@@ -1,0 +1,5 @@
+\\Mac\Home\Desktop\UCO Sem 2\C++ Programs\ColtonZacharyAssignment1\ColtonZacharyAssignment1\obj\Debug\ColtonZacharyAssignment1.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\UCO Sem 2\C++ Programs\ColtonZacharyAssignment1\ColtonZacharyAssignment1\obj\Debug\WeatherApp.MainForm.resources
+\\Mac\Home\Desktop\UCO Sem 2\C++ Programs\ColtonZacharyAssignment1\ColtonZacharyAssignment1\obj\Debug\ColtonZacharyAssignment1.Properties.Resources.resources
+\\Mac\Home\Desktop\UCO Sem 2\C++ Programs\ColtonZacharyAssignment1\ColtonZacharyAssignment1\obj\Debug\ColtonZacharyAssignment1.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\UCO Sem 2\C++ Programs\ColtonZacharyAssignment1\ColtonZacharyAssignment1\obj\Debug\ColtonZacharyAssignment1.csproj.CoreCompileInputs.cache

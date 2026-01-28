@@ -1,0 +1,5 @@
+ID: 1001, Name: John Doe, Age: 19, Department: Computer Science
+ID: 1002, Name: Jane Smith, Age: 20, Department: Electrical Engineering
+ID: 1003, Name: Bob Johnson, Age: 21, Department: Mechanical Engineering
+ID: 1004, Name: Alice Brown, Age: 22, Department: Mathematics
+ID: 1005, Name: Tom White, Age: 18, Department: Biology

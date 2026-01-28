@@ -1,0 +1,5 @@
+1001,John Doe,19,Computer Science
+1002,Jane Smith,20,Electrical Engineering
+1003,Bob Johnson,21,Mechanical Engineering
+1004,Alice Brown,22,Mathematics
+1005,Tom White,18,Biology

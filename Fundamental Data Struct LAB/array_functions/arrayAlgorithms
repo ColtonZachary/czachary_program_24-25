@@ -1,0 +1,84 @@
+#include <iostream>
+#include <cassert>
+using namespace std;
+
+int findSum(int[], int);
+int findRange(int[], int);
+void bubbleSort(int[], int);
+
+void arrayAlgorithms()
+{
+    cout << "3. Array Algorithms" << endl;
+
+    //defining array called data with 10 random int that are not sorted
+    int data[10] = {3, 1, 4, 1, 5, 9, 2, 6, 5, 3};
+    // Setting sum of array to sum
+    int sum = findSum(data, 10);
+    // Checking to make sure function findSum works correctly
+    assert(sum == 39);
+    // Setting range of array to range
+    int range = findRange(data, 10);
+    // Checking to make sure function findRange works correctly
+    assert(range == 8);
+    // Calling function to sort array data
+    bubbleSort(data, 10);
+    // Checking to see if array is sorted
+    assert(data[0] == 1);
+    assert(data[1] == 1);
+    assert(data[2] == 2);
+    assert(data[3] == 3);
+    assert(data[4] == 3);
+    assert(data[5] == 4);
+    assert(data[6] == 5);
+    assert(data[7] == 5);
+    assert(data[8] == 6);
+    assert(data[9] == 9);
+
+}
+
+// Function to sort array through bubble sort algorithm
+void bubbleSort(int values[], int size)
+{
+    for (int i = 0; i < size - 1; i++)
+    {
+        for (int j = 0; j <size -1 - i; j++)
+        {
+            if (values[j] > values[j + 1])
+            {
+                int temp = values[j];
+                values[j] = values[j + 1];
+                values[j + 1] = temp;
+            }
+        }
+    }
+}
+
+// Function to find range of an array
+int findRange(int values[], int size)
+{
+    int min = values[0];
+    int max = values[0];
+    for (int i = 1; i < size; i++)
+    {
+       if (values[i] < min)
+       {
+            min = values[i];
+       }
+       if (values[i] > max)
+       {
+            max = values[i];
+       }
+    }
+    return max - min;
+}
+
+// Function to find sum of an array
+int findSum(int values[], int size)
+{
+    int sum = 0;
+    for (int i = 0; i < size; i++)
+    {
+        sum += values[i];
+    }
+    return sum;
+}

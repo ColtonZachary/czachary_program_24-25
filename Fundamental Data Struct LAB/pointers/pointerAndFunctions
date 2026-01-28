@@ -1,0 +1,115 @@
+#include <iostream>
+#include <cassert>
+using namespace std;
+
+//int computeSum1(int[], int);
+int computeSum1(int*, int);
+int computeSum2(int*, int);
+int computeSum3(int*, int);
+int findIndex(int*, int, int);
+
+void pointerAndFunctions()
+{
+    cout << "3. Pointer and Functions" << endl;
+
+    // Defining an array named data with 5 elements
+    int data[5] = {1, 2, 3, 4, 5};
+    assert(data == &data[0]);
+
+    int n = *data;
+    assert(n == 1);
+    n = *(data + 1);
+    assert(n == 2);
+    // ++data is not allowed, data is a read only constant
+    int* p = data;
+    ++p;
+    assert(*p == 2);
+
+    int sum = 1 + 2 + 3 + 4 + 5;
+    assert(computeSum1(data, 5) == sum);
+    assert(computeSum2(data, 5) == sum);
+    assert(computeSum3(data, 5) == sum);
+
+    // Defining an array named scores with 10 unsorted random integers
+    int scores[10] = {5,3,2,1,4,6,7,9,8,10};
+    int index = findIndex(scores, 10, 7);
+    assert(index == 6);
+    index = findIndex(scores, 10, 11);
+    assert(index == -1);
+    index = findIndex(scores, 10, 5);
+    assert(index == 0);
+
+
+    // Passing partial array
+    index = findIndex(scores + 3, 7, 7);
+    assert(index == 3);
+    index = findIndex(&scores[5], 3, 9);
+    assert(index == 2);
+    index = findIndex(&scores[7], 3, 3);
+    assert(index == -1);
+
+    // Function pointer
+    int (*x)(int*, int, int);
+    x = findIndex;
+    index = (*x)(scores, 10, 7);
+    assert(index == 6);
+
+    int (*y)(int*, int);
+    y = computeSum1;
+    sum = (*y)(data, 5);
+    assert(sum == 15);
+    y = computeSum2;
+    sum = (*y)(data, 5);
+    assert(sum == 15);
+    y = computeSum3;
+    sum = (*y)(data, 5);
+    assert(sum == 15);
+
+}
+
+int findIndex(int* array, int size, int value)
+{
+    for (int i = 0; i < size; i++)
+    {
+        if(*array == value)
+        {
+            return i;
+        }
+        array++;
+    }
+    return -1;
+}
+
+int computeSum3(int* array, int size)
+{
+    int sum = 0;
+    for (int i = 0; i < size; i++)
+    {
+        sum += *array;
+        array++;
+    }
+    return sum;
+}
+
+int computeSum2(int* array, int size)
+{
+    int sum = 0;
+    for (int i = 0; i < size; i++)
+    {
+        sum += *(array + i);
+    }
+    return sum;
+}
+
+
+//int computeSum1(int values*, int size)
+int computeSum1(int values[], int size) // When you define values like as in here it is actually a pointer
+{
+    int sum = 0;
+    for (int i = 0; i < size; i++)
+    {
+        sum += values[i];
+    }
+    return sum;
+}
+
